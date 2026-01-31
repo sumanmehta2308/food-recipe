@@ -4,11 +4,13 @@ All business logic, validations, and data handling for these features are implem
 Authentication
 
 Signup Page
-
+![alt text](signup.png)
 Register a new user using name, email, and password
 
 Passwords are stored securely using hashing
 Login Page
+<img width="1922" height="888" alt="login" src="https://github.com/user-attachments/assets/daa6807d-6c1c-44a8-8026-d3ab87618026" />
+Authenticate users using email and password
 Authenticate users using email and password
 Returns authentication token/session on successful login
 Recipe Management
@@ -22,6 +24,7 @@ View Recipes
 Fetch all available recipes
 Fetch recipe details by recipe ID
 🥦 Recipe Filtering
+![alt text](<view recipe.png>)
 Filter recipes based on category:
 Vegetarian
 Non‑Vegetarian
@@ -31,10 +34,11 @@ Authenticated users can:
 Write a review for a recipe
 Give feedback/comments
 Reviews are stored and associated with:
+![alt text](review.png)
 User
 Recipe
 Backend Functionality
-
+![alt text](<view food.png>)
 RESTful API architecture
 Input validation on all routes
 Secure authentication handling

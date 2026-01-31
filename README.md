@@ -4,7 +4,8 @@ All business logic, validations, and data handling for these features are implem
 Authentication
 
 Signup Page
-![alt text](signup.png)
+<img width="1922" height="888" alt="signup" src="https://github.com/user-attachments/assets/59ed96c3-0298-4c83-bebb-86cc87c63575" />
+
 Register a new user using name, email, and password
 
 Passwords are stored securely using hashing
@@ -24,22 +25,30 @@ View Recipes
 Fetch all available recipes
 Fetch recipe details by recipe ID
 🥦 Recipe Filtering
-![alt text](<view recipe.png>)
-Filter recipes based on category:
+Filter recipes based on categ
+<img width="1922" height="888" alt="view food" src="https://github.com/user-attachments/assets/cb5ee2c7-4375-4576-9b09-f3bfd8924272" />
+ory:
 Vegetarian
 Non‑Vegetarian
 This filtering logic is handled at the backend level to ensure efficient querying.
 Write a Review
-Authenticated users can:
+
+Authenticated users ca
+<img width="1922" height="888" alt="review" src="https://github.com/user-attachments/assets/e15a2785-7802-4f04-8a48-4789cdef17bb" />
+n:
 Write a review for a recipe
 Give feedback/comments
 Reviews are stored and associated with:
-![alt text](review.png)
+
 User
+<img width="1922" height="888" alt="review" src="https://github.com/user-attachments/assets/ff4c202c-aa16-4b08-aad7-9d436f363a21" />
+
 Recipe
 Backend Functionality
-![alt text](<view food.png>)
-RESTful API architecture
+
+RESTful API architec
+<img width="1922" height="888" alt="view food" src="https://github.com/user-attachments/assets/26af5e72-193d-43c8-aa95-d21399cf9c21" />
+ture
 Input validation on all routes
 Secure authentication handling
 Structured API responses
